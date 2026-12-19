@@ -1,2 +1,2 @@
-# Template-Repo
-Template Repo for Unity, Wwise, and FMOD
+# Farm Physics Game for Game Coding 2 assignment
+Grab/throw, plant/harvest, and return/deliver systems.
